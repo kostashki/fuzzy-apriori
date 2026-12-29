@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fuzzy-association-rules-apriori"
+version = "0.1.0"
+description = "Mine fuzzy association rules from quantitative data using Apriori."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+fuzzy-apriori = "apriori.__main__:main"
+
+[tool.setuptools]
+packages = ["apriori"]
+include-package-data = false
